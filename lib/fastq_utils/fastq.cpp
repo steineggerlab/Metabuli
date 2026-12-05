@@ -316,7 +316,7 @@ char* fastq_qualRange2enc(unsigned int min_qual,unsigned int max_qual) {
 }
 
 // return 0 on sucess, 1 otherwise
-inline int fastq_validate_entry(FASTQ_FILE* fd,FASTQ_ENTRY *e) {
+int fastq_validate_entry(FASTQ_FILE* fd,FASTQ_ENTRY *e) {
 //(char *hdr,char *hdr2,char *seq,char *qual,unsigned long linenum,const char* filename) {
   char rname1[MAX_LABEL_LENGTH];
   char rname2[MAX_LABEL_LENGTH];
