@@ -138,8 +138,11 @@ void Reporter::writeReportFile(
     fclose(fp);
 
     // Write Krona chart
-    if (jobId.empty()) { return; }
-    
+    if (jobId.empty() &&
+        (reportType != ReportType::Default || kronaFileName.empty())) {
+        return;
+    }
+
     FILE *kronaFile = nullptr;
 
     if (reportType == ReportType::Default) {
